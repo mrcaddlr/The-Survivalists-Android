@@ -1,0 +1,16 @@
+{
+  "id": 897450,
+  "name": "The Survivalists",
+  "cursorSpeed": 1,
+  "elements": [
+    {"type":"STICK","shape":"CIRCLE","bindings":["KEY_W","KEY_D","KEY_S","KEY_A"],"scale":1.18,"x":0.145,"y":0.735,"toggleSwitch":false,"text":"","iconId":0},
+    {"type":"BUTTON","shape":"CIRCLE","bindings":["KEY_SHIFT_L","NONE","NONE","NONE"],"scale":0.82,"x":0.625,"y":0.875,"toggleSwitch":true,"text":"RUN","iconId":0},
+    {"type":"BUTTON","shape":"ROUND_RECT","bindings":["KEY_C","NONE","NONE","NONE"],"scale":0.72,"x":0.075,"y":0.105,"toggleSwitch":false,"text":"CRAFT","iconId":0},
+    {"type":"BUTTON","shape":"ROUND_RECT","bindings":["KEY_R","NONE","NONE","NONE"],"scale":0.72,"x":0.185,"y":0.105,"toggleSwitch":false,"text":"BUILD","iconId":0},
+    {"type":"BUTTON","shape":"ROUND_RECT","bindings":["KEY_Q","NONE","NONE","NONE"],"scale":0.72,"x":0.295,"y":0.105,"toggleSwitch":false,"text":"MONKEY","iconId":0},
+    {"type":"BUTTON","shape":"ROUND_RECT","bindings":["KEY_TAB","NONE","NONE","NONE"],"scale":0.68,"x":0.405,"y":0.105,"toggleSwitch":false,"text":"LOG","iconId":0},
+    {"type":"BUTTON","shape":"ROUND_RECT","bindings":["KEY_M","NONE","NONE","NONE"],"scale":0.68,"x":0.515,"y":0.105,"toggleSwitch":false,"text":"MAP","iconId":0},
+    {"type":"BUTTON","shape":"ROUND_RECT","bindings":["KEY_F","NONE","NONE","NONE"],"scale":0.72,"x":0.93,"y":0.105,"toggleSwitch":false,"text":"CANCEL","iconId":0},
+    {"type":"BUTTON","shape":"CIRCLE","bindings":["KEY_SPACE","NONE","NONE","NONE"],"scale":0.92,"x":0.86,"y":0.76,"toggleSwitch":false,"text":"INTERACT","iconId":0}
+  ]
+}
